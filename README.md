@@ -130,11 +130,11 @@ In Google Apps Script, click the **Triggers (⏰)** icon and add two triggers:
 3. `Display Name`
 4. `Email`
 5. `Phone`
-6. `Chapter` *(Slack Field `Xf09MGK1C86Q`)*
-7. `Age Range` *(Slack Field `Xf09N7BMLJTS`)*
-8. `Membership` *(Slack Field `Xf09NKRWFND6`)*
-9. `Member Group` *(Slack Field `Xf0A772PKPK9`)*
-10. `Title` *(Slack Field `Xf06NT787AG3`)*
+6. `Chapter` *(Slack Field `FIELD_ID_HERE`)*
+7. `Age Range` *(Slack Field `FIELD_ID_HERE`)*
+8. `Membership` *(Slack Field `FIELD_ID_HERE`)*
+9. `Member Group` *(Slack Field `FIELD_ID_HERE`)*
+10. `Title` *(Slack Field `FIELD_ID_HERE`)*
 11. `Updated At`
 12. `Status`
 
