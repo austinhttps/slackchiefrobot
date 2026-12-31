@@ -54,8 +54,8 @@ A production-ready Google Apps Script (V8 runtime) integration with Slack and Go
 
 ### Step 1: Clone Repository & Configure Clasp
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/austinhttps/slackchiefrobot.git
+cd slackchiefrobot
 cp .clasp.json.example .clasp.json
 ```
 Edit `.clasp.json` and insert your Google Apps Script `scriptId`.
